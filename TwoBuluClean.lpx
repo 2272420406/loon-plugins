@@ -1,0 +1,10 @@
+#!name=两步路首页净化
+#!desc=去掉首页活动、商城、保险等运营模块，只保留线路精选
+#!author=Muse
+#!tag=去广告
+
+[Script]
+两步路首页净化 = type=http-response, pattern=^https:\/\/helper\.2bulu\.com\/v9\/home\/indexConfig, requires-body=true, script-path=https://raw.githubusercontent.com/2272420406/loon-plugins/main/TwoBuluClean.js
+
+[MitM]
+hostname = helper.2bulu.com
