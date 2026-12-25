@@ -8,3 +8,28 @@ http-response ^https:\/\/helper\.2bulu\.com\/v9\/home\/indexConfig script-path=h
 
 [MitM]
 hostname = helper.2bulu.com
+
+[Rule]
+DOMAIN,px.effirst.com,REJECT-DICT
+DOMAIN,imp-fe.sm.cn,REJECT-DICT
+DOMAIN,site.u-mob.cn,REJECT-DICT
+DOMAIN,i.kejet.net,REJECT-DICT
+DOMAIN,inner-report.baihemob.com,REJECT-DICT
+DOMAIN,ssp-api.futongjieti.cn,REJECT-DICT
+DOMAIN-SUFFIX,baihemob.com,REJECT-DICT
+DOMAIN-SUFFIX,ycbian.com,REJECT-DICT
+DOMAIN-SUFFIX,dxunion.cn,REJECT-DICT
+DOMAIN-SUFFIX,funlinkads.com,REJECT-DICT
+DOMAIN-SUFFIX,massx.com,REJECT-DICT
+DOMAIN-SUFFIX,tapseek.cn,REJECT-DICT
+DOMAIN-SUFFIX,1nmob.com,REJECT-DICT
+DOMAIN-SUFFIX,bluebellls.com,REJECT-DICT
+DOMAIN-SUFFIX,szytop.com,REJECT-DICT
+DOMAIN-SUFFIX,bigda.com,REJECT-DICT
+DOMAIN-SUFFIX,gzhyao.cn,REJECT-DICT
+DOMAIN-SUFFIX,fanliang.cc,REJECT-DICT
+DOMAIN-SUFFIX,qianyuanshutou.com,REJECT-DICT
+DOMAIN-SUFFIX,billowlink.com,REJECT-DICT
+DOMAIN-SUFFIX,buluken.com,REJECT-DICT
+DOMAIN-SUFFIX,hzzfcm.com,REJECT-DICT
+DOMAIN-SUFFIX,ydmob.com,REJECT-DICT
