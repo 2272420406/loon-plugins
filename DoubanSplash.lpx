@@ -1,0 +1,11 @@
+#!name=豆瓣去开屏
+#!desc=拦截豆瓣开屏广告接口
+#!author=Muse
+#!tag=去广告
+
+[URL Rewrite]
+^https?:\/\/api\.douban\.com\/v2\/app_ads - reject
+^https?:\/\/frodo\.douban\.com\/api\/v2\/erebor - reject
+
+[MitM]
+hostname = api.douban.com, frodo.douban.com
