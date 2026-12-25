@@ -4,7 +4,7 @@
 #!tag=去广告
 
 [Script]
-两步路首页净化 = type=http-response, pattern=^https:\/\/helper\.2bulu\.com\/v9\/home\/indexConfig, requires-body=true, script-path=https://raw.githubusercontent.com/2272420406/loon-plugins/main/TwoBuluClean.js
+http-response ^https:\/\/helper\.2bulu\.com\/v9\/home\/indexConfig script-path=https://raw.githubusercontent.com/2272420406/loon-plugins/main/TwoBuluClean.js,requires-body=true,timeout=10,tag=TwoBuluClean,enable=true
 
 [MitM]
 hostname = helper.2bulu.com
