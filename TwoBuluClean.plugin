@@ -1,0 +1,35 @@
+#!name=两步路首页净化
+#!desc=去掉首页活动、商城、保险等运营模块，只保留线路精选
+#!author=Muse
+#!tag=去广告
+
+[Script]
+http-response ^https:\/\/helper\.2bulu\.com\/v9\/home\/indexConfig script-path=https://raw.githubusercontent.com/2272420406/loon-plugins/main/TwoBuluClean.js,requires-body=true,timeout=10,tag=TwoBuluClean,enable=true
+
+[MitM]
+hostname = helper.2bulu.com
+
+[Rule]
+DOMAIN,px.effirst.com,REJECT-DICT
+DOMAIN,imp-fe.sm.cn,REJECT-DICT
+DOMAIN,site.u-mob.cn,REJECT-DICT
+DOMAIN,i.kejet.net,REJECT-DICT
+DOMAIN,inner-report.baihemob.com,REJECT-DICT
+DOMAIN,ssp-api.futongjieti.cn,REJECT-DICT
+DOMAIN-SUFFIX,baihemob.com,REJECT-DICT
+DOMAIN-SUFFIX,ycbian.com,REJECT-DICT
+DOMAIN-SUFFIX,dxunion.cn,REJECT-DICT
+DOMAIN-SUFFIX,funlinkads.com,REJECT-DICT
+DOMAIN-SUFFIX,massx.com,REJECT-DICT
+DOMAIN-SUFFIX,tapseek.cn,REJECT-DICT
+DOMAIN-SUFFIX,1nmob.com,REJECT-DICT
+DOMAIN-SUFFIX,bluebellls.com,REJECT-DICT
+DOMAIN-SUFFIX,szytop.com,REJECT-DICT
+DOMAIN-SUFFIX,bigda.com,REJECT-DICT
+DOMAIN-SUFFIX,gzhyao.cn,REJECT-DICT
+DOMAIN-SUFFIX,fanliang.cc,REJECT-DICT
+DOMAIN-SUFFIX,qianyuanshutou.com,REJECT-DICT
+DOMAIN-SUFFIX,billowlink.com,REJECT-DICT
+DOMAIN-SUFFIX,buluken.com,REJECT-DICT
+DOMAIN-SUFFIX,hzzfcm.com,REJECT-DICT
+DOMAIN-SUFFIX,ydmob.com,REJECT-DICT
