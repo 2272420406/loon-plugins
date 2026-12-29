@@ -1,0 +1,13 @@
+#!name=QQ音乐去开屏
+#!desc=只拦QQ音乐开屏广告下发接口，简洁纯规则，不动听歌歌词下载
+#!author=Muse
+#!tag=去广告
+
+[Rule]
+# 开屏广告内容下发接口（只拦这一条路径，不误伤 c6 其他接口）
+URL-REGEX,^https?://c6\.y\.qq\.com/tips/fcgi-bin/fcg_get_advert,REJECT
+# 腾讯音乐广告域名
+DOMAIN,tmead.y.qq.com,REJECT
+DOMAIN,tmeadbak.y.qq.com,REJECT
+DOMAIN,tmeadquic.y.qq.com,REJECT
+DOMAIN-SUFFIX,szmg.qq.com,REJECT
